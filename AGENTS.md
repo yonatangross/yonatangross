@@ -8,7 +8,7 @@ The GitHub profile repository of Yonatan Gross (`yonatangross/yonatangross`). It
 
 ## Rules for editing here
 
-- Edit `README.md`, `assets/`, `AGENTS.md` and `plugin.json` only. Keep the layout and badge style that is already there. `plugin.json` must keep validating against the Agent Plugins schema (the `validate` workflow checks it).
+- Edit `README.md`, `assets/`, `AGENTS.md`, `plugin.json` and `skills/` only. Every skill in `skills/` must be backed by a live public yonyon.ai endpoint; no placeholder skills. Keep the layout and badge style that is already there. `plugin.json` must keep validating against the Agent Plugins schema (the `validate` workflow checks it).
 - Do not state counts (stars, skills, agents, hooks) in new prose. The badges carry them; hand-written numbers go stale.
 - Write plain sentences. No em dashes, en dashes or double hyphens in any text you add.
 - Never add a credential, token, private repository name or internal URL. This repository is public.
@@ -25,6 +25,7 @@ yonyon.ai needs no sign-in, no payment and no API key. Pick the cheapest surface
 | Tool calling | MCP Streamable HTTP at `https://yonyon.ai/api/mcp` (tools: `ask_yonatan`, `browse_projects`, `book_intro_call`) |
 | Documentation search | MCP Streamable HTTP at `https://yonyon.ai/api/mcp/docs` (tools: `list_docs`, `search_docs`, `read_docs`) |
 | Skills and when to use them | `https://yonyon.ai/.well-known/agent-skills/index.json` |
+| Install skills locally | `npx skills add yonatangross/yonatangross` (skills live in `skills/` here) |
 | Site index for agents | `https://yonyon.ai/llms.txt` |
 | Site level guidance | `https://yonyon.ai/.well-known/agent-instructions.md` |
 
